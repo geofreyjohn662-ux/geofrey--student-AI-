@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Geofrey Student AI</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+h1 {
+  color: #38bdf8;
+}
+
+input {
+  width: 90%;
+  padding: 13px;
+  border-radius: 8px;
+  border: none;
+  margin: 15px 0;
+}
+
+button {
+  padding: 12px 25px;
+  background: #0ea5e9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>Geofrey Student AI</h1>
+
+<p>Your Smart Learning Assistant</p>
+
+<p>Welcome! Karibu mwanafunzi.</p>
+
+<input type="text" id="question"
+placeholder="Ask your question here...">
+
+<button onclick="askAI()">Ask AI</button>
+
+<p id="answer"></p>
+
+</div>
+
+<script>
+function askAI() {
+  const question = document.getElementById("question").value;
+
+  if (question.trim() === "") {
+    document.getElementById("answer").innerText =
+    "Please enter your question first.";
+  } else {
+    document.getElementById("answer").innerText =
+    "Thank you! Your question: " + question;
+  }
+}
+</script>
+
+</body>
+</html>
